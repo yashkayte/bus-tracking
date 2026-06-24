@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VeloTrack - Real-Time Vehicle Tracking Dashboard</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="A premium, real-time vehicle movement and route tracking dashboard. Built using Node.js, Express, and Leaflet.js.">
+  
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+     integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+     crossorigin=""/>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-container">
+    
+    <!-- Sidebar Controls & Telematics Panel -->
+    <aside class="sidebar" id="dashboard-sidebar">
+      <header class="app-header">
+        <div class="logo-area">
+          <i class="fa-solid fa-satellite-dish pulse-icon"></i>
+          <h1>VeloTrack</h1>
+        </div>
+        <div class="connection-status" id="connection-status">
+          <span class="status-indicator online"></span>
+          <span class="status-text">LIVE</span>
+        </div>
+      </header>
+
+      <!-- Route Selector -->
+      <section class="panel-section">
+        <label for="route-select" class="section-title"><i class="fa-solid fa-map-route"></i> Select Active Route</label>
+        <div class="custom-select-wrapper">
+          <select id="route-select" class="control-select">
+            <!-- Loaded dynamically from API -->
+          </select>
+          <i class="fa-solid fa-chevron-down select-arrow"></i>
+        </div>
+        <p class="route-description" id="route-desc">Loading route information...</p>
+      </section>
+
+      <!-- Driver Details -->
+      <section class="panel-section driver-section" id="driver-details-panel">
+        <label class="section-title"><i class="fa-solid fa-user-tie"></i> Driver Assigned</label>
+        <div class="driver-card">
+          <div class="driver-avatar">
+            <i class="fa-solid fa-user-astronaut"></i>
+          </div>
+          <div class="driver-info">
+            <h4 class="driver-name" id="driver-name">Loading...</h4>
+            <div class="driver-contact">
+              <i class="fa-solid fa-phone"></i>
+              <a href="#" class="driver-phone" id="driver-phone">Loading...</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bus Stops Panel -->
+      <section class="panel-section stops-section" id="stops-panel">
+        <div class="stops-header">
+          <label class="section-title"><i class="fa-solid fa-bus-simple"></i> Bus Stops</label>
+          <span class="next-stop-badge" id="next-stop-badge">Next: —</span>
+        </div>
+        <div class="stops-timeline" id="stops-timeline">
+          <!-- Populated dynamically -->
+        </div>
+      </section>
+
+      <!-- Status Dashboard -->
+      <section class="panel-section stats-grid">
+        <!-- Status Card -->
+        <div class="stat-card">
+          <span class="stat-label">STATUS</span>
+          <div class="stat-value-container">
+            <span class="status-badge" id="vehicle-status">IDLE</span>
+          </div>
+        </div>
+
+        <!-- Speed Card -->
+        <div class="stat-card highlight">
+          <span class="stat-label">CURRENT SPEED</span>
+          <div class="stat-value-container">
+            <span class="stat-number" id="speed-val">0</span>
+            <span class="stat-unit">km/h</span>
+          </div>
+          <div class="speedometer-bar">
+            <div class="speedometer-fill" id="speed-fill" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <!-- Coordinates Card -->
+        <div class="stat-card col-span-2">
+          <span class="stat-label">COORDINATES</span>
+          <div class="coordinates-container">
+            <span class="coordinates-text" id="coords-val">17.385044, 78.486671</span>
+            <button id="copy-coords" class="icon-btn-small" title="Copy Coordinates">
+              <i class="fa-regular fa-copy"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Progress Card -->
+        <div class="stat-card col-span-2">
+          <div class="progress-header">
+            <span class="stat-label">ROUTE PROGRESS</span>
+            <span class="progress-percentage" id="progress-pct">0%</span>
+          </div>
+          <div class="progress-bar-wrapper">
+            <div class="progress-bar-fill" id="progress-fill" style="width: 0%"></div>
+          </div>
+          <div class="progress-details">
+            <span id="route-start-node">Start</span>
+            <span id="route-end-node">Destination</span>
+          </div>
+        </div>
+
+        <!-- Distance and Time Card -->
+        <div class="stat-card">
+          <span class="stat-label">EST. DISTANCE</span>
+          <div class="stat-value-container">
+            <span class="stat-number-small" id="distance-val">0.0</span>
+            <span class="stat-unit">km</span>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <span class="stat-label">EST. TIME LEFT</span>
+          <div class="stat-value-container">
+            <span class="stat-number-small" id="time-val">0m 0s</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Simulation Controls -->
+      <section class="panel-section controls-panel">
+        <h3 class="section-title">Simulation Controls</h3>
+        <div class="action-buttons">
+          <button id="btn-play-pause" class="btn btn-primary" title="Play/Pause Simulation">
+            <i class="fa-solid fa-play"></i> <span id="btn-play-text">Resume</span>
+          </button>
+          <button id="btn-reset" class="btn btn-secondary" title="Reset Simulation">
+            <i class="fa-solid fa-rotate-left"></i> Reset
+          </button>
+        </div>
+
+        <div class="multiplier-control">
+          <span class="control-label">Speed Multiplier:</span>
+          <div class="multiplier-buttons">
+            <button class="mult-btn active" data-mult="1">1x</button>
+            <button class="mult-btn" data-mult="2">2x</button>
+            <button class="mult-btn" data-mult="5">5x</button>
+            <button class="mult-btn" data-mult="10">10x</button>
+          </div>
+        </div>
+
+        <div class="toggle-control">
+          <label class="switch-container">
+            <input type="checkbox" id="toggle-autocenter" checked>
+            <span class="switch-slider"></span>
+          </label>
+          <span class="toggle-label">Auto-center Map on Vehicle</span>
+        </div>
+      </section>
+
+      <!-- Environment Settings -->
+      <section class="panel-section environment-panel">
+        <h3 class="section-title"><i class="fa-solid fa-cloud-sun"></i> Environment Settings</h3>
+        
+        <div class="env-control-group">
+          <span class="control-label">Traffic Density:</span>
+          <div class="env-btn-group" id="traffic-control-group">
+            <button class="env-btn active" data-type="traffic" data-value="clear">
+              <i class="fa-solid fa-road"></i> Clear
+            </button>
+            <button class="env-btn" data-type="traffic" data-value="moderate">
+              <i class="fa-solid fa-car-side"></i> Moderate
+            </button>
+            <button class="env-btn" data-type="traffic" data-value="congested">
+              <i class="fa-solid fa-traffic-light"></i> Heavy
+            </button>
+          </div>
+        </div>
+
+        <div class="env-control-group">
+          <span class="control-label">Weather Condition:</span>
+          <div class="env-btn-group" id="weather-control-group">
+            <button class="env-btn active" data-type="weather" data-value="sunny">
+              <i class="fa-solid fa-sun"></i> Sunny
+            </button>
+            <button class="env-btn" data-type="weather" data-value="rainy">
+              <i class="fa-solid fa-cloud-showers-heavy"></i> Rainy
+            </button>
+            <button class="env-btn" data-type="weather" data-value="foggy">
+              <i class="fa-solid fa-smog"></i> Foggy
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Live Logs Panel -->
+      <section class="panel-section logs-section">
+        <h3 class="section-title">Telemetry Stream</h3>
+        <div class="logs-container" id="logs-container">
+          <div class="log-entry system">System initialized. Awaiting updates...</div>
+        </div>
+      </section>
+    </aside>
+
+    <!-- Main Map Viewport -->
+    <main class="map-viewport" id="map-container">
+      <div id="map"></div>
+      <!-- Floating Next Stop Overlay on Map -->
+      <div class="map-overlay" id="map-next-stop-overlay" style="display:none;">
+        <i class="fa-solid fa-bus-simple"></i>
+        <span id="map-next-stop-text">Next Stop</span>
+      </div>
+      <!-- Weather Overlay Canvas -->
+      <canvas id="weather-canvas" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 999;"></canvas>
+    </main>
+
+    <!-- Toast Notification -->
+    <div class="toast-container" id="toast-container"></div>
+
+  </div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+     integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+     crossorigin=""></script>
+  <!-- Custom Javascript -->
+  <script src="app.js"></script>
+</body>
+</html>

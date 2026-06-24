@@ -1,0 +1,1756 @@
+{
+  "route-1": {
+    "id": "route-1",
+    "name": "Route 1: Old City Explorer (Charminar to Koti)",
+    "description": "Cruising through the historic streets of Hyderabad, crossing the Musi river past the Salar Jung Museum.",
+    "startName": "Charminar",
+    "endName": "Koti Market",
+    "points": [
+      {
+        "latitude": 17.3616,
+        "longitude": 78.4747,
+        "bearing": 356.4,
+        "speed": 25,
+        "timestamp": "2026-06-05T10:00:00.000Z"
+      },
+      {
+        "latitude": 17.361856,
+        "longitude": 78.474683,
+        "bearing": 356.4,
+        "speed": 28,
+        "timestamp": "2026-06-05T10:00:03.000Z"
+      },
+      {
+        "latitude": 17.362111,
+        "longitude": 78.474667,
+        "bearing": 356.4,
+        "speed": 29,
+        "timestamp": "2026-06-05T10:00:06.000Z"
+      },
+      {
+        "latitude": 17.362367,
+        "longitude": 78.47465,
+        "bearing": 356.4,
+        "speed": 31,
+        "timestamp": "2026-06-05T10:00:09.000Z"
+      },
+      {
+        "latitude": 17.362622,
+        "longitude": 78.474633,
+        "bearing": 356.4,
+        "speed": 31,
+        "timestamp": "2026-06-05T10:00:12.000Z"
+      },
+      {
+        "latitude": 17.362878,
+        "longitude": 78.474617,
+        "bearing": 356.4,
+        "speed": 27,
+        "timestamp": "2026-06-05T10:00:15.000Z"
+      },
+      {
+        "latitude": 17.363133,
+        "longitude": 78.4746,
+        "bearing": 356.4,
+        "speed": 25,
+        "timestamp": "2026-06-05T10:00:18.000Z"
+      },
+      {
+        "latitude": 17.363389,
+        "longitude": 78.474583,
+        "bearing": 356.4,
+        "speed": 22,
+        "timestamp": "2026-06-05T10:00:21.000Z"
+      },
+      {
+        "latitude": 17.363644,
+        "longitude": 78.474567,
+        "bearing": 356.4,
+        "speed": 21,
+        "timestamp": "2026-06-05T10:00:24.000Z"
+      },
+      {
+        "latitude": 17.3639,
+        "longitude": 78.47455,
+        "bearing": 356.4,
+        "speed": 19,
+        "timestamp": "2026-06-05T10:00:27.000Z"
+      },
+      {
+        "latitude": 17.364156,
+        "longitude": 78.474533,
+        "bearing": 356.4,
+        "speed": 19,
+        "timestamp": "2026-06-05T10:00:30.000Z"
+      },
+      {
+        "latitude": 17.364411,
+        "longitude": 78.474517,
+        "bearing": 356.4,
+        "speed": 21,
+        "timestamp": "2026-06-05T10:00:33.000Z"
+      },
+      {
+        "latitude": 17.364667,
+        "longitude": 78.4745,
+        "bearing": 356.4,
+        "speed": 23,
+        "timestamp": "2026-06-05T10:00:36.000Z"
+      },
+      {
+        "latitude": 17.364922,
+        "longitude": 78.474483,
+        "bearing": 356.4,
+        "speed": 26,
+        "timestamp": "2026-06-05T10:00:39.000Z"
+      },
+      {
+        "latitude": 17.365178,
+        "longitude": 78.474467,
+        "bearing": 356.4,
+        "speed": 30,
+        "timestamp": "2026-06-05T10:00:42.000Z"
+      },
+      {
+        "latitude": 17.365433,
+        "longitude": 78.47445,
+        "bearing": 356.4,
+        "speed": 30,
+        "timestamp": "2026-06-05T10:00:45.000Z"
+      },
+      {
+        "latitude": 17.365689,
+        "longitude": 78.474433,
+        "bearing": 356.4,
+        "speed": 31,
+        "timestamp": "2026-06-05T10:00:48.000Z"
+      },
+      {
+        "latitude": 17.365944,
+        "longitude": 78.474417,
+        "bearing": 356.4,
+        "speed": 30,
+        "timestamp": "2026-06-05T10:00:51.000Z"
+      },
+      {
+        "latitude": 17.3662,
+        "longitude": 78.4744,
+        "bearing": 355.6,
+        "speed": 29,
+        "timestamp": "2026-06-05T10:00:54.000Z"
+      },
+      {
+        "latitude": 17.366478,
+        "longitude": 78.474378,
+        "bearing": 355.6,
+        "speed": 32,
+        "timestamp": "2026-06-05T10:00:57.000Z"
+      },
+      {
+        "latitude": 17.366756,
+        "longitude": 78.474356,
+        "bearing": 355.6,
+        "speed": 34,
+        "timestamp": "2026-06-05T10:01:00.000Z"
+      },
+      {
+        "latitude": 17.367033,
+        "longitude": 78.474333,
+        "bearing": 355.6,
+        "speed": 36,
+        "timestamp": "2026-06-05T10:01:03.000Z"
+      },
+      {
+        "latitude": 17.367311,
+        "longitude": 78.474311,
+        "bearing": 355.6,
+        "speed": 34,
+        "timestamp": "2026-06-05T10:01:06.000Z"
+      },
+      {
+        "latitude": 17.367589,
+        "longitude": 78.474289,
+        "bearing": 355.6,
+        "speed": 33,
+        "timestamp": "2026-06-05T10:01:09.000Z"
+      },
+      {
+        "latitude": 17.367867,
+        "longitude": 78.474267,
+        "bearing": 355.6,
+        "speed": 31,
+        "timestamp": "2026-06-05T10:01:12.000Z"
+      },
+      {
+        "latitude": 17.368144,
+        "longitude": 78.474244,
+        "bearing": 355.6,
+        "speed": 28,
+        "timestamp": "2026-06-05T10:01:15.000Z"
+      },
+      {
+        "latitude": 17.368422,
+        "longitude": 78.474222,
+        "bearing": 355.6,
+        "speed": 28,
+        "timestamp": "2026-06-05T10:01:18.000Z"
+      },
+      {
+        "latitude": 17.3687,
+        "longitude": 78.4742,
+        "bearing": 355.6,
+        "speed": 26,
+        "timestamp": "2026-06-05T10:01:21.000Z"
+      },
+      {
+        "latitude": 17.368978,
+        "longitude": 78.474178,
+        "bearing": 355.6,
+        "speed": 26,
+        "timestamp": "2026-06-05T10:01:24.000Z"
+      },
+      {
+        "latitude": 17.369256,
+        "longitude": 78.474156,
+        "bearing": 355.6,
+        "speed": 27,
+        "timestamp": "2026-06-05T10:01:27.000Z"
+      },
+      {
+        "latitude": 17.369533,
+        "longitude": 78.474133,
+        "bearing": 355.6,
+        "speed": 29,
+        "timestamp": "2026-06-05T10:01:30.000Z"
+      },
+      {
+        "latitude": 17.369811,
+        "longitude": 78.474111,
+        "bearing": 355.6,
+        "speed": 32,
+        "timestamp": "2026-06-05T10:01:33.000Z"
+      },
+      {
+        "latitude": 17.370089,
+        "longitude": 78.474089,
+        "bearing": 355.6,
+        "speed": 32,
+        "timestamp": "2026-06-05T10:01:36.000Z"
+      },
+      {
+        "latitude": 17.370367,
+        "longitude": 78.474067,
+        "bearing": 355.6,
+        "speed": 36,
+        "timestamp": "2026-06-05T10:01:39.000Z"
+      },
+      {
+        "latitude": 17.370644,
+        "longitude": 78.474044,
+        "bearing": 355.6,
+        "speed": 35,
+        "timestamp": "2026-06-05T10:01:42.000Z"
+      },
+      {
+        "latitude": 17.370922,
+        "longitude": 78.474022,
+        "bearing": 355.6,
+        "speed": 35,
+        "timestamp": "2026-06-05T10:01:45.000Z"
+      },
+      {
+        "latitude": 17.3712,
+        "longitude": 78.474,
+        "bearing": 14.2,
+        "speed": 35,
+        "timestamp": "2026-06-05T10:01:48.000Z"
+      },
+      {
+        "latitude": 17.371389,
+        "longitude": 78.47405,
+        "bearing": 14.2,
+        "speed": 38,
+        "timestamp": "2026-06-05T10:01:51.000Z"
+      },
+      {
+        "latitude": 17.371578,
+        "longitude": 78.4741,
+        "bearing": 14.2,
+        "speed": 40,
+        "timestamp": "2026-06-05T10:01:54.000Z"
+      },
+      {
+        "latitude": 17.371767,
+        "longitude": 78.47415,
+        "bearing": 14.2,
+        "speed": 39,
+        "timestamp": "2026-06-05T10:01:57.000Z"
+      },
+      {
+        "latitude": 17.371956,
+        "longitude": 78.4742,
+        "bearing": 14.2,
+        "speed": 40,
+        "timestamp": "2026-06-05T10:02:00.000Z"
+      },
+      {
+        "latitude": 17.372144,
+        "longitude": 78.47425,
+        "bearing": 14.2,
+        "speed": 37,
+        "timestamp": "2026-06-05T10:02:03.000Z"
+      },
+      {
+        "latitude": 17.372333,
+        "longitude": 78.4743,
+        "bearing": 14.2,
+        "speed": 37,
+        "timestamp": "2026-06-05T10:02:06.000Z"
+      },
+      {
+        "latitude": 17.372522,
+        "longitude": 78.47435,
+        "bearing": 14.2,
+        "speed": 33,
+        "timestamp": "2026-06-05T10:02:09.000Z"
+      },
+      {
+        "latitude": 17.372711,
+        "longitude": 78.4744,
+        "bearing": 14.2,
+        "speed": 31,
+        "timestamp": "2026-06-05T10:02:12.000Z"
+      },
+      {
+        "latitude": 17.3729,
+        "longitude": 78.47445,
+        "bearing": 14.2,
+        "speed": 30,
+        "timestamp": "2026-06-05T10:02:15.000Z"
+      },
+      {
+        "latitude": 17.373089,
+        "longitude": 78.4745,
+        "bearing": 14.2,
+        "speed": 30,
+        "timestamp": "2026-06-05T10:02:18.000Z"
+      },
+      {
+        "latitude": 17.373278,
+        "longitude": 78.47455,
+        "bearing": 14.2,
+        "speed": 31,
+        "timestamp": "2026-06-05T10:02:21.000Z"
+      },
+      {
+        "latitude": 17.373467,
+        "longitude": 78.4746,
+        "bearing": 14.2,
+        "speed": 35,
+        "timestamp": "2026-06-05T10:02:24.000Z"
+      },
+      {
+        "latitude": 17.373656,
+        "longitude": 78.47465,
+        "bearing": 14.2,
+        "speed": 35,
+        "timestamp": "2026-06-05T10:02:27.000Z"
+      },
+      {
+        "latitude": 17.373844,
+        "longitude": 78.4747,
+        "bearing": 14.2,
+        "speed": 37,
+        "timestamp": "2026-06-05T10:02:30.000Z"
+      },
+      {
+        "latitude": 17.374033,
+        "longitude": 78.47475,
+        "bearing": 14.2,
+        "speed": 40,
+        "timestamp": "2026-06-05T10:02:33.000Z"
+      },
+      {
+        "latitude": 17.374222,
+        "longitude": 78.4748,
+        "bearing": 14.2,
+        "speed": 41,
+        "timestamp": "2026-06-05T10:02:36.000Z"
+      },
+      {
+        "latitude": 17.374411,
+        "longitude": 78.47485,
+        "bearing": 14.2,
+        "speed": 39,
+        "timestamp": "2026-06-05T10:02:39.000Z"
+      },
+      {
+        "latitude": 17.3746,
+        "longitude": 78.4749,
+        "bearing": 118.5,
+        "speed": 19,
+        "timestamp": "2026-06-05T10:02:42.000Z"
+      },
+      {
+        "latitude": 17.374439,
+        "longitude": 78.475211,
+        "bearing": 118.5,
+        "speed": 24,
+        "timestamp": "2026-06-05T10:02:45.000Z"
+      },
+      {
+        "latitude": 17.374278,
+        "longitude": 78.475522,
+        "bearing": 118.5,
+        "speed": 24,
+        "timestamp": "2026-06-05T10:02:48.000Z"
+      },
+      {
+        "latitude": 17.374117,
+        "longitude": 78.475833,
+        "bearing": 118.5,
+        "speed": 26,
+        "timestamp": "2026-06-05T10:02:51.000Z"
+      },
+      {
+        "latitude": 17.373956,
+        "longitude": 78.476144,
+        "bearing": 118.5,
+        "speed": 23,
+        "timestamp": "2026-06-05T10:02:54.000Z"
+      },
+      {
+        "latitude": 17.373794,
+        "longitude": 78.476456,
+        "bearing": 118.5,
+        "speed": 22,
+        "timestamp": "2026-06-05T10:02:57.000Z"
+      },
+      {
+        "latitude": 17.373633,
+        "longitude": 78.476767,
+        "bearing": 118.5,
+        "speed": 20,
+        "timestamp": "2026-06-05T10:03:00.000Z"
+      },
+      {
+        "latitude": 17.373472,
+        "longitude": 78.477078,
+        "bearing": 118.5,
+        "speed": 18,
+        "timestamp": "2026-06-05T10:03:03.000Z"
+      },
+      {
+        "latitude": 17.373311,
+        "longitude": 78.477389,
+        "bearing": 118.5,
+        "speed": 17,
+        "timestamp": "2026-06-05T10:03:06.000Z"
+      },
+      {
+        "latitude": 17.37315,
+        "longitude": 78.4777,
+        "bearing": 118.5,
+        "speed": 15,
+        "timestamp": "2026-06-05T10:03:09.000Z"
+      },
+      {
+        "latitude": 17.372989,
+        "longitude": 78.478011,
+        "bearing": 118.5,
+        "speed": 14,
+        "timestamp": "2026-06-05T10:03:12.000Z"
+      },
+      {
+        "latitude": 17.372828,
+        "longitude": 78.478322,
+        "bearing": 118.5,
+        "speed": 15,
+        "timestamp": "2026-06-05T10:03:15.000Z"
+      },
+      {
+        "latitude": 17.372667,
+        "longitude": 78.478633,
+        "bearing": 118.5,
+        "speed": 20,
+        "timestamp": "2026-06-05T10:03:18.000Z"
+      },
+      {
+        "latitude": 17.372506,
+        "longitude": 78.478944,
+        "bearing": 118.5,
+        "speed": 22,
+        "timestamp": "2026-06-05T10:03:21.000Z"
+      },
+      {
+        "latitude": 17.372344,
+        "longitude": 78.479256,
+        "bearing": 118.5,
+        "speed": 24,
+        "timestamp": "2026-06-05T10:03:24.000Z"
+      },
+      {
+        "latitude": 17.372183,
+        "longitude": 78.479567,
+        "bearing": 118.5,
+        "speed": 24,
+        "timestamp": "2026-06-05T10:03:27.000Z"
+      },
+      {
+        "latitude": 17.372022,
+        "longitude": 78.479878,
+        "bearing": 118.5,
+        "speed": 25,
+        "timestamp": "2026-06-05T10:03:30.000Z"
+      },
+      {
+        "latitude": 17.371861,
+        "longitude": 78.480189,
+        "bearing": 118.5,
+        "speed": 24,
+        "timestamp": "2026-06-05T10:03:33.000Z"
+      },
+      {
+        "latitude": 17.3717,
+        "longitude": 78.4805,
+        "bearing": 58.9,
+        "speed": 40,
+        "timestamp": "2026-06-05T10:03:36.000Z"
+      },
+      {
+        "latitude": 17.371828,
+        "longitude": 78.480722,
+        "bearing": 58.9,
+        "speed": 42,
+        "timestamp": "2026-06-05T10:03:39.000Z"
+      },
+      {
+        "latitude": 17.371956,
+        "longitude": 78.480944,
+        "bearing": 58.9,
+        "speed": 45,
+        "timestamp": "2026-06-05T10:03:42.000Z"
+      },
+      {
+        "latitude": 17.372083,
+        "longitude": 78.481167,
+        "bearing": 58.9,
+        "speed": 45,
+        "timestamp": "2026-06-05T10:03:45.000Z"
+      },
+      {
+        "latitude": 17.372211,
+        "longitude": 78.481389,
+        "bearing": 58.9,
+        "speed": 45,
+        "timestamp": "2026-06-05T10:03:48.000Z"
+      },
+      {
+        "latitude": 17.372339,
+        "longitude": 78.481611,
+        "bearing": 58.9,
+        "speed": 44,
+        "timestamp": "2026-06-05T10:03:51.000Z"
+      },
+      {
+        "latitude": 17.372467,
+        "longitude": 78.481833,
+        "bearing": 58.9,
+        "speed": 40,
+        "timestamp": "2026-06-05T10:03:54.000Z"
+      },
+      {
+        "latitude": 17.372594,
+        "longitude": 78.482056,
+        "bearing": 58.9,
+        "speed": 38,
+        "timestamp": "2026-06-05T10:03:57.000Z"
+      },
+      {
+        "latitude": 17.372722,
+        "longitude": 78.482278,
+        "bearing": 58.9,
+        "speed": 37,
+        "timestamp": "2026-06-05T10:04:00.000Z"
+      },
+      {
+        "latitude": 17.37285,
+        "longitude": 78.4825,
+        "bearing": 58.9,
+        "speed": 34,
+        "timestamp": "2026-06-05T10:04:03.000Z"
+      },
+      {
+        "latitude": 17.372978,
+        "longitude": 78.482722,
+        "bearing": 58.9,
+        "speed": 36,
+        "timestamp": "2026-06-05T10:04:06.000Z"
+      },
+      {
+        "latitude": 17.373106,
+        "longitude": 78.482944,
+        "bearing": 58.9,
+        "speed": 37,
+        "timestamp": "2026-06-05T10:04:09.000Z"
+      },
+      {
+        "latitude": 17.373233,
+        "longitude": 78.483167,
+        "bearing": 58.9,
+        "speed": 39,
+        "timestamp": "2026-06-05T10:04:12.000Z"
+      },
+      {
+        "latitude": 17.373361,
+        "longitude": 78.483389,
+        "bearing": 58.9,
+        "speed": 42,
+        "timestamp": "2026-06-05T10:04:15.000Z"
+      },
+      {
+        "latitude": 17.373489,
+        "longitude": 78.483611,
+        "bearing": 58.9,
+        "speed": 43,
+        "timestamp": "2026-06-05T10:04:18.000Z"
+      },
+      {
+        "latitude": 17.373617,
+        "longitude": 78.483833,
+        "bearing": 58.9,
+        "speed": 45,
+        "timestamp": "2026-06-05T10:04:21.000Z"
+      },
+      {
+        "latitude": 17.373744,
+        "longitude": 78.484056,
+        "bearing": 58.9,
+        "speed": 46,
+        "timestamp": "2026-06-05T10:04:24.000Z"
+      },
+      {
+        "latitude": 17.373872,
+        "longitude": 78.484278,
+        "bearing": 58.9,
+        "speed": 43,
+        "timestamp": "2026-06-05T10:04:27.000Z"
+      },
+      {
+        "latitude": 17.374,
+        "longitude": 78.4845,
+        "bearing": 39.9,
+        "speed": 34,
+        "timestamp": "2026-06-05T10:04:30.000Z"
+      },
+      {
+        "latitude": 17.374222,
+        "longitude": 78.484694,
+        "bearing": 39.9,
+        "speed": 39,
+        "timestamp": "2026-06-05T10:04:33.000Z"
+      },
+      {
+        "latitude": 17.374444,
+        "longitude": 78.484889,
+        "bearing": 39.9,
+        "speed": 41,
+        "timestamp": "2026-06-05T10:04:36.000Z"
+      },
+      {
+        "latitude": 17.374667,
+        "longitude": 78.485083,
+        "bearing": 39.9,
+        "speed": 41,
+        "timestamp": "2026-06-05T10:04:39.000Z"
+      },
+      {
+        "latitude": 17.374889,
+        "longitude": 78.485278,
+        "bearing": 39.9,
+        "speed": 39,
+        "timestamp": "2026-06-05T10:04:42.000Z"
+      },
+      {
+        "latitude": 17.375111,
+        "longitude": 78.485472,
+        "bearing": 39.9,
+        "speed": 39,
+        "timestamp": "2026-06-05T10:04:45.000Z"
+      },
+      {
+        "latitude": 17.375333,
+        "longitude": 78.485667,
+        "bearing": 39.9,
+        "speed": 35,
+        "timestamp": "2026-06-05T10:04:48.000Z"
+      },
+      {
+        "latitude": 17.375556,
+        "longitude": 78.485861,
+        "bearing": 39.9,
+        "speed": 33,
+        "timestamp": "2026-06-05T10:04:51.000Z"
+      },
+      {
+        "latitude": 17.375778,
+        "longitude": 78.486056,
+        "bearing": 39.9,
+        "speed": 31,
+        "timestamp": "2026-06-05T10:04:54.000Z"
+      },
+      {
+        "latitude": 17.376,
+        "longitude": 78.48625,
+        "bearing": 39.9,
+        "speed": 31,
+        "timestamp": "2026-06-05T10:04:57.000Z"
+      },
+      {
+        "latitude": 17.376222,
+        "longitude": 78.486444,
+        "bearing": 39.9,
+        "speed": 29,
+        "timestamp": "2026-06-05T10:05:00.000Z"
+      },
+      {
+        "latitude": 17.376444,
+        "longitude": 78.486639,
+        "bearing": 39.9,
+        "speed": 31,
+        "timestamp": "2026-06-05T10:05:03.000Z"
+      },
+      {
+        "latitude": 17.376667,
+        "longitude": 78.486833,
+        "bearing": 39.9,
+        "speed": 34,
+        "timestamp": "2026-06-05T10:05:06.000Z"
+      },
+      {
+        "latitude": 17.376889,
+        "longitude": 78.487028,
+        "bearing": 39.9,
+        "speed": 37,
+        "timestamp": "2026-06-05T10:05:09.000Z"
+      },
+      {
+        "latitude": 17.377111,
+        "longitude": 78.487222,
+        "bearing": 39.9,
+        "speed": 38,
+        "timestamp": "2026-06-05T10:05:12.000Z"
+      },
+      {
+        "latitude": 17.377333,
+        "longitude": 78.487417,
+        "bearing": 39.9,
+        "speed": 41,
+        "timestamp": "2026-06-05T10:05:15.000Z"
+      },
+      {
+        "latitude": 17.377556,
+        "longitude": 78.487611,
+        "bearing": 39.9,
+        "speed": 41,
+        "timestamp": "2026-06-05T10:05:18.000Z"
+      },
+      {
+        "latitude": 17.377778,
+        "longitude": 78.487806,
+        "bearing": 39.9,
+        "speed": 38,
+        "timestamp": "2026-06-05T10:05:21.000Z"
+      },
+      {
+        "latitude": 17.378,
+        "longitude": 78.488,
+        "bearing": 322.9,
+        "speed": 45,
+        "timestamp": "2026-06-05T10:05:24.000Z"
+      },
+      {
+        "latitude": 17.378267,
+        "longitude": 78.487789,
+        "bearing": 322.9,
+        "speed": 48,
+        "timestamp": "2026-06-05T10:05:27.000Z"
+      },
+      {
+        "latitude": 17.378533,
+        "longitude": 78.487578,
+        "bearing": 322.9,
+        "speed": 49,
+        "timestamp": "2026-06-05T10:05:30.000Z"
+      },
+      {
+        "latitude": 17.3788,
+        "longitude": 78.487367,
+        "bearing": 322.9,
+        "speed": 50,
+        "timestamp": "2026-06-05T10:05:33.000Z"
+      },
+      {
+        "latitude": 17.379067,
+        "longitude": 78.487156,
+        "bearing": 322.9,
+        "speed": 49,
+        "timestamp": "2026-06-05T10:05:36.000Z"
+      },
+      {
+        "latitude": 17.379333,
+        "longitude": 78.486944,
+        "bearing": 322.9,
+        "speed": 48,
+        "timestamp": "2026-06-05T10:05:39.000Z"
+      },
+      {
+        "latitude": 17.3796,
+        "longitude": 78.486733,
+        "bearing": 322.9,
+        "speed": 45,
+        "timestamp": "2026-06-05T10:05:42.000Z"
+      },
+      {
+        "latitude": 17.379867,
+        "longitude": 78.486522,
+        "bearing": 322.9,
+        "speed": 44,
+        "timestamp": "2026-06-05T10:05:45.000Z"
+      },
+      {
+        "latitude": 17.380133,
+        "longitude": 78.486311,
+        "bearing": 322.9,
+        "speed": 41,
+        "timestamp": "2026-06-05T10:05:48.000Z"
+      },
+      {
+        "latitude": 17.3804,
+        "longitude": 78.4861,
+        "bearing": 322.9,
+        "speed": 40,
+        "timestamp": "2026-06-05T10:05:51.000Z"
+      },
+      {
+        "latitude": 17.380667,
+        "longitude": 78.485889,
+        "bearing": 322.9,
+        "speed": 40,
+        "timestamp": "2026-06-05T10:05:54.000Z"
+      },
+      {
+        "latitude": 17.380933,
+        "longitude": 78.485678,
+        "bearing": 322.9,
+        "speed": 41,
+        "timestamp": "2026-06-05T10:05:57.000Z"
+      },
+      {
+        "latitude": 17.3812,
+        "longitude": 78.485467,
+        "bearing": 322.9,
+        "speed": 42,
+        "timestamp": "2026-06-05T10:06:00.000Z"
+      },
+      {
+        "latitude": 17.381467,
+        "longitude": 78.485256,
+        "bearing": 322.9,
+        "speed": 48,
+        "timestamp": "2026-06-05T10:06:03.000Z"
+      },
+      {
+        "latitude": 17.381733,
+        "longitude": 78.485044,
+        "bearing": 322.9,
+        "speed": 49,
+        "timestamp": "2026-06-05T10:06:06.000Z"
+      },
+      {
+        "latitude": 17.382,
+        "longitude": 78.484833,
+        "bearing": 322.9,
+        "speed": 49,
+        "timestamp": "2026-06-05T10:06:09.000Z"
+      },
+      {
+        "latitude": 17.382267,
+        "longitude": 78.484622,
+        "bearing": 322.9,
+        "speed": 50,
+        "timestamp": "2026-06-05T10:06:12.000Z"
+      },
+      {
+        "latitude": 17.382533,
+        "longitude": 78.484411,
+        "bearing": 322.9,
+        "speed": 49,
+        "timestamp": "2026-06-05T10:06:15.000Z"
+      },
+      {
+        "latitude": 17.3828,
+        "longitude": 78.4842,
+        "bearing": 322.9,
+        "speed": 0,
+        "timestamp": "2026-06-05T10:06:18.000Z"
+      }
+    ]
+  },
+  "route-2": {
+    "id": "route-2",
+    "name": "Route 2: IT Corridor Commute (Mindspace to Biodiversity)",
+    "description": "Driving through Hitec City, across the scenic Cable Bridge, and ending near Biodiversity Park.",
+    "startName": "Mindspace",
+    "endName": "Biodiversity Park",
+    "points": [
+      {
+        "latitude": 17.4416,
+        "longitude": 78.3812,
+        "bearing": 294.4,
+        "speed": 40,
+        "timestamp": "2026-06-05T10:00:00.000Z"
+      },
+      {
+        "latitude": 17.441695,
+        "longitude": 78.38098,
+        "bearing": 294.4,
+        "speed": 42,
+        "timestamp": "2026-06-05T10:00:03.000Z"
+      },
+      {
+        "latitude": 17.44179,
+        "longitude": 78.38076,
+        "bearing": 294.4,
+        "speed": 44,
+        "timestamp": "2026-06-05T10:00:06.000Z"
+      },
+      {
+        "latitude": 17.441885,
+        "longitude": 78.38054,
+        "bearing": 294.4,
+        "speed": 44,
+        "timestamp": "2026-06-05T10:00:09.000Z"
+      },
+      {
+        "latitude": 17.44198,
+        "longitude": 78.38032,
+        "bearing": 294.4,
+        "speed": 44,
+        "timestamp": "2026-06-05T10:00:12.000Z"
+      },
+      {
+        "latitude": 17.442075,
+        "longitude": 78.3801,
+        "bearing": 294.4,
+        "speed": 42,
+        "timestamp": "2026-06-05T10:00:15.000Z"
+      },
+      {
+        "latitude": 17.44217,
+        "longitude": 78.37988,
+        "bearing": 294.4,
+        "speed": 41,
+        "timestamp": "2026-06-05T10:00:18.000Z"
+      },
+      {
+        "latitude": 17.442265,
+        "longitude": 78.37966,
+        "bearing": 294.4,
+        "speed": 37,
+        "timestamp": "2026-06-05T10:00:21.000Z"
+      },
+      {
+        "latitude": 17.44236,
+        "longitude": 78.37944,
+        "bearing": 294.4,
+        "speed": 35,
+        "timestamp": "2026-06-05T10:00:24.000Z"
+      },
+      {
+        "latitude": 17.442455,
+        "longitude": 78.37922,
+        "bearing": 294.4,
+        "speed": 35,
+        "timestamp": "2026-06-05T10:00:27.000Z"
+      },
+      {
+        "latitude": 17.44255,
+        "longitude": 78.379,
+        "bearing": 294.4,
+        "speed": 37,
+        "timestamp": "2026-06-05T10:00:30.000Z"
+      },
+      {
+        "latitude": 17.442645,
+        "longitude": 78.37878,
+        "bearing": 294.4,
+        "speed": 37,
+        "timestamp": "2026-06-05T10:00:33.000Z"
+      },
+      {
+        "latitude": 17.44274,
+        "longitude": 78.37856,
+        "bearing": 294.4,
+        "speed": 39,
+        "timestamp": "2026-06-05T10:00:36.000Z"
+      },
+      {
+        "latitude": 17.442835,
+        "longitude": 78.37834,
+        "bearing": 294.4,
+        "speed": 40,
+        "timestamp": "2026-06-05T10:00:39.000Z"
+      },
+      {
+        "latitude": 17.44293,
+        "longitude": 78.37812,
+        "bearing": 294.4,
+        "speed": 44,
+        "timestamp": "2026-06-05T10:00:42.000Z"
+      },
+      {
+        "latitude": 17.443025,
+        "longitude": 78.3779,
+        "bearing": 294.4,
+        "speed": 46,
+        "timestamp": "2026-06-05T10:00:45.000Z"
+      },
+      {
+        "latitude": 17.44312,
+        "longitude": 78.37768,
+        "bearing": 294.4,
+        "speed": 46,
+        "timestamp": "2026-06-05T10:00:48.000Z"
+      },
+      {
+        "latitude": 17.443215,
+        "longitude": 78.37746,
+        "bearing": 294.4,
+        "speed": 43,
+        "timestamp": "2026-06-05T10:00:51.000Z"
+      },
+      {
+        "latitude": 17.44331,
+        "longitude": 78.37724,
+        "bearing": 294.4,
+        "speed": 42,
+        "timestamp": "2026-06-05T10:00:54.000Z"
+      },
+      {
+        "latitude": 17.443405,
+        "longitude": 78.37702,
+        "bearing": 294.4,
+        "speed": 39,
+        "timestamp": "2026-06-05T10:00:57.000Z"
+      },
+      {
+        "latitude": 17.4435,
+        "longitude": 78.3768,
+        "bearing": 211.5,
+        "speed": 49,
+        "timestamp": "2026-06-05T10:01:00.000Z"
+      },
+      {
+        "latitude": 17.443165,
+        "longitude": 78.376585,
+        "bearing": 211.5,
+        "speed": 51,
+        "timestamp": "2026-06-05T10:01:03.000Z"
+      },
+      {
+        "latitude": 17.44283,
+        "longitude": 78.37637,
+        "bearing": 211.5,
+        "speed": 55,
+        "timestamp": "2026-06-05T10:01:06.000Z"
+      },
+      {
+        "latitude": 17.442495,
+        "longitude": 78.376155,
+        "bearing": 211.5,
+        "speed": 56,
+        "timestamp": "2026-06-05T10:01:09.000Z"
+      },
+      {
+        "latitude": 17.44216,
+        "longitude": 78.37594,
+        "bearing": 211.5,
+        "speed": 55,
+        "timestamp": "2026-06-05T10:01:12.000Z"
+      },
+      {
+        "latitude": 17.441825,
+        "longitude": 78.375725,
+        "bearing": 211.5,
+        "speed": 53,
+        "timestamp": "2026-06-05T10:01:15.000Z"
+      },
+      {
+        "latitude": 17.44149,
+        "longitude": 78.37551,
+        "bearing": 211.5,
+        "speed": 51,
+        "timestamp": "2026-06-05T10:01:18.000Z"
+      },
+      {
+        "latitude": 17.441155,
+        "longitude": 78.375295,
+        "bearing": 211.5,
+        "speed": 49,
+        "timestamp": "2026-06-05T10:01:21.000Z"
+      },
+      {
+        "latitude": 17.44082,
+        "longitude": 78.37508,
+        "bearing": 211.5,
+        "speed": 46,
+        "timestamp": "2026-06-05T10:01:24.000Z"
+      },
+      {
+        "latitude": 17.440485,
+        "longitude": 78.374865,
+        "bearing": 211.5,
+        "speed": 45,
+        "timestamp": "2026-06-05T10:01:27.000Z"
+      },
+      {
+        "latitude": 17.44015,
+        "longitude": 78.37465,
+        "bearing": 211.5,
+        "speed": 45,
+        "timestamp": "2026-06-05T10:01:30.000Z"
+      },
+      {
+        "latitude": 17.439815,
+        "longitude": 78.374435,
+        "bearing": 211.5,
+        "speed": 48,
+        "timestamp": "2026-06-05T10:01:33.000Z"
+      },
+      {
+        "latitude": 17.43948,
+        "longitude": 78.37422,
+        "bearing": 211.5,
+        "speed": 49,
+        "timestamp": "2026-06-05T10:01:36.000Z"
+      },
+      {
+        "latitude": 17.439145,
+        "longitude": 78.374005,
+        "bearing": 211.5,
+        "speed": 51,
+        "timestamp": "2026-06-05T10:01:39.000Z"
+      },
+      {
+        "latitude": 17.43881,
+        "longitude": 78.37379,
+        "bearing": 211.5,
+        "speed": 54,
+        "timestamp": "2026-06-05T10:01:42.000Z"
+      },
+      {
+        "latitude": 17.438475,
+        "longitude": 78.373575,
+        "bearing": 211.5,
+        "speed": 56,
+        "timestamp": "2026-06-05T10:01:45.000Z"
+      },
+      {
+        "latitude": 17.43814,
+        "longitude": 78.37336,
+        "bearing": 211.5,
+        "speed": 56,
+        "timestamp": "2026-06-05T10:01:48.000Z"
+      },
+      {
+        "latitude": 17.437805,
+        "longitude": 78.373145,
+        "bearing": 211.5,
+        "speed": 54,
+        "timestamp": "2026-06-05T10:01:51.000Z"
+      },
+      {
+        "latitude": 17.43747,
+        "longitude": 78.37293,
+        "bearing": 211.5,
+        "speed": 53,
+        "timestamp": "2026-06-05T10:01:54.000Z"
+      },
+      {
+        "latitude": 17.437135,
+        "longitude": 78.372715,
+        "bearing": 211.5,
+        "speed": 51,
+        "timestamp": "2026-06-05T10:01:57.000Z"
+      },
+      {
+        "latitude": 17.4368,
+        "longitude": 78.3725,
+        "bearing": 159.8,
+        "speed": 44,
+        "timestamp": "2026-06-05T10:02:00.000Z"
+      },
+      {
+        "latitude": 17.43641,
+        "longitude": 78.37265,
+        "bearing": 159.8,
+        "speed": 47,
+        "timestamp": "2026-06-05T10:02:03.000Z"
+      },
+      {
+        "latitude": 17.43602,
+        "longitude": 78.3728,
+        "bearing": 159.8,
+        "speed": 50,
+        "timestamp": "2026-06-05T10:02:06.000Z"
+      },
+      {
+        "latitude": 17.43563,
+        "longitude": 78.37295,
+        "bearing": 159.8,
+        "speed": 51,
+        "timestamp": "2026-06-05T10:02:09.000Z"
+      },
+      {
+        "latitude": 17.43524,
+        "longitude": 78.3731,
+        "bearing": 159.8,
+        "speed": 50,
+        "timestamp": "2026-06-05T10:02:12.000Z"
+      },
+      {
+        "latitude": 17.43485,
+        "longitude": 78.37325,
+        "bearing": 159.8,
+        "speed": 48,
+        "timestamp": "2026-06-05T10:02:15.000Z"
+      },
+      {
+        "latitude": 17.43446,
+        "longitude": 78.3734,
+        "bearing": 159.8,
+        "speed": 46,
+        "timestamp": "2026-06-05T10:02:18.000Z"
+      },
+      {
+        "latitude": 17.43407,
+        "longitude": 78.37355,
+        "bearing": 159.8,
+        "speed": 42,
+        "timestamp": "2026-06-05T10:02:21.000Z"
+      },
+      {
+        "latitude": 17.43368,
+        "longitude": 78.3737,
+        "bearing": 159.8,
+        "speed": 42,
+        "timestamp": "2026-06-05T10:02:24.000Z"
+      },
+      {
+        "latitude": 17.43329,
+        "longitude": 78.37385,
+        "bearing": 159.8,
+        "speed": 40,
+        "timestamp": "2026-06-05T10:02:27.000Z"
+      },
+      {
+        "latitude": 17.4329,
+        "longitude": 78.374,
+        "bearing": 159.8,
+        "speed": 41,
+        "timestamp": "2026-06-05T10:02:30.000Z"
+      },
+      {
+        "latitude": 17.43251,
+        "longitude": 78.37415,
+        "bearing": 159.8,
+        "speed": 43,
+        "timestamp": "2026-06-05T10:02:33.000Z"
+      },
+      {
+        "latitude": 17.43212,
+        "longitude": 78.3743,
+        "bearing": 159.8,
+        "speed": 43,
+        "timestamp": "2026-06-05T10:02:36.000Z"
+      },
+      {
+        "latitude": 17.43173,
+        "longitude": 78.37445,
+        "bearing": 159.8,
+        "speed": 46,
+        "timestamp": "2026-06-05T10:02:39.000Z"
+      },
+      {
+        "latitude": 17.43134,
+        "longitude": 78.3746,
+        "bearing": 159.8,
+        "speed": 49,
+        "timestamp": "2026-06-05T10:02:42.000Z"
+      },
+      {
+        "latitude": 17.43095,
+        "longitude": 78.37475,
+        "bearing": 159.8,
+        "speed": 51,
+        "timestamp": "2026-06-05T10:02:45.000Z"
+      },
+      {
+        "latitude": 17.43056,
+        "longitude": 78.3749,
+        "bearing": 159.8,
+        "speed": 50,
+        "timestamp": "2026-06-05T10:02:48.000Z"
+      },
+      {
+        "latitude": 17.43017,
+        "longitude": 78.37505,
+        "bearing": 159.8,
+        "speed": 48,
+        "timestamp": "2026-06-05T10:02:51.000Z"
+      },
+      {
+        "latitude": 17.42978,
+        "longitude": 78.3752,
+        "bearing": 159.8,
+        "speed": 46,
+        "timestamp": "2026-06-05T10:02:54.000Z"
+      },
+      {
+        "latitude": 17.42939,
+        "longitude": 78.37535,
+        "bearing": 159.8,
+        "speed": 44,
+        "timestamp": "2026-06-05T10:02:57.000Z"
+      },
+      {
+        "latitude": 17.429,
+        "longitude": 78.3755,
+        "bearing": 235.4,
+        "speed": 56,
+        "timestamp": "2026-06-05T10:03:00.000Z"
+      },
+      {
+        "latitude": 17.42877,
+        "longitude": 78.37515,
+        "bearing": 235.4,
+        "speed": 58,
+        "timestamp": "2026-06-05T10:03:03.000Z"
+      },
+      {
+        "latitude": 17.42854,
+        "longitude": 78.3748,
+        "bearing": 235.4,
+        "speed": 58,
+        "timestamp": "2026-06-05T10:03:06.000Z"
+      },
+      {
+        "latitude": 17.42831,
+        "longitude": 78.37445,
+        "bearing": 235.4,
+        "speed": 59,
+        "timestamp": "2026-06-05T10:03:09.000Z"
+      },
+      {
+        "latitude": 17.42808,
+        "longitude": 78.3741,
+        "bearing": 235.4,
+        "speed": 59,
+        "timestamp": "2026-06-05T10:03:12.000Z"
+      },
+      {
+        "latitude": 17.42785,
+        "longitude": 78.37375,
+        "bearing": 235.4,
+        "speed": 58,
+        "timestamp": "2026-06-05T10:03:15.000Z"
+      },
+      {
+        "latitude": 17.42762,
+        "longitude": 78.3734,
+        "bearing": 235.4,
+        "speed": 56,
+        "timestamp": "2026-06-05T10:03:18.000Z"
+      },
+      {
+        "latitude": 17.42739,
+        "longitude": 78.37305,
+        "bearing": 235.4,
+        "speed": 55,
+        "timestamp": "2026-06-05T10:03:21.000Z"
+      },
+      {
+        "latitude": 17.42716,
+        "longitude": 78.3727,
+        "bearing": 235.4,
+        "speed": 51,
+        "timestamp": "2026-06-05T10:03:24.000Z"
+      },
+      {
+        "latitude": 17.42693,
+        "longitude": 78.37235,
+        "bearing": 235.4,
+        "speed": 51,
+        "timestamp": "2026-06-05T10:03:27.000Z"
+      },
+      {
+        "latitude": 17.4267,
+        "longitude": 78.372,
+        "bearing": 235.4,
+        "speed": 51,
+        "timestamp": "2026-06-05T10:03:30.000Z"
+      },
+      {
+        "latitude": 17.42647,
+        "longitude": 78.37165,
+        "bearing": 235.4,
+        "speed": 52,
+        "timestamp": "2026-06-05T10:03:33.000Z"
+      },
+      {
+        "latitude": 17.42624,
+        "longitude": 78.3713,
+        "bearing": 235.4,
+        "speed": 53,
+        "timestamp": "2026-06-05T10:03:36.000Z"
+      },
+      {
+        "latitude": 17.42601,
+        "longitude": 78.37095,
+        "bearing": 235.4,
+        "speed": 56,
+        "timestamp": "2026-06-05T10:03:39.000Z"
+      },
+      {
+        "latitude": 17.42578,
+        "longitude": 78.3706,
+        "bearing": 235.4,
+        "speed": 57,
+        "timestamp": "2026-06-05T10:03:42.000Z"
+      },
+      {
+        "latitude": 17.42555,
+        "longitude": 78.37025,
+        "bearing": 235.4,
+        "speed": 61,
+        "timestamp": "2026-06-05T10:03:45.000Z"
+      },
+      {
+        "latitude": 17.42532,
+        "longitude": 78.3699,
+        "bearing": 235.4,
+        "speed": 60,
+        "timestamp": "2026-06-05T10:03:48.000Z"
+      },
+      {
+        "latitude": 17.42509,
+        "longitude": 78.36955,
+        "bearing": 235.4,
+        "speed": 60,
+        "timestamp": "2026-06-05T10:03:51.000Z"
+      },
+      {
+        "latitude": 17.42486,
+        "longitude": 78.3692,
+        "bearing": 235.4,
+        "speed": 58,
+        "timestamp": "2026-06-05T10:03:54.000Z"
+      },
+      {
+        "latitude": 17.42463,
+        "longitude": 78.36885,
+        "bearing": 235.4,
+        "speed": 55,
+        "timestamp": "2026-06-05T10:03:57.000Z"
+      },
+      {
+        "latitude": 17.4244,
+        "longitude": 78.3685,
+        "bearing": 253.6,
+        "speed": 60,
+        "timestamp": "2026-06-05T10:04:00.000Z"
+      },
+      {
+        "latitude": 17.424255,
+        "longitude": 78.367985,
+        "bearing": 253.6,
+        "speed": 61,
+        "timestamp": "2026-06-05T10:04:03.000Z"
+      },
+      {
+        "latitude": 17.42411,
+        "longitude": 78.36747,
+        "bearing": 253.6,
+        "speed": 64,
+        "timestamp": "2026-06-05T10:04:06.000Z"
+      },
+      {
+        "latitude": 17.423965,
+        "longitude": 78.366955,
+        "bearing": 253.6,
+        "speed": 66,
+        "timestamp": "2026-06-05T10:04:09.000Z"
+      },
+      {
+        "latitude": 17.42382,
+        "longitude": 78.36644,
+        "bearing": 253.6,
+        "speed": 66,
+        "timestamp": "2026-06-05T10:04:12.000Z"
+      },
+      {
+        "latitude": 17.423675,
+        "longitude": 78.365925,
+        "bearing": 253.6,
+        "speed": 62,
+        "timestamp": "2026-06-05T10:04:15.000Z"
+      },
+      {
+        "latitude": 17.42353,
+        "longitude": 78.36541,
+        "bearing": 253.6,
+        "speed": 60,
+        "timestamp": "2026-06-05T10:04:18.000Z"
+      },
+      {
+        "latitude": 17.423385,
+        "longitude": 78.364895,
+        "bearing": 253.6,
+        "speed": 57,
+        "timestamp": "2026-06-05T10:04:21.000Z"
+      },
+      {
+        "latitude": 17.42324,
+        "longitude": 78.36438,
+        "bearing": 253.6,
+        "speed": 55,
+        "timestamp": "2026-06-05T10:04:24.000Z"
+      },
+      {
+        "latitude": 17.423095,
+        "longitude": 78.363865,
+        "bearing": 253.6,
+        "speed": 54,
+        "timestamp": "2026-06-05T10:04:27.000Z"
+      },
+      {
+        "latitude": 17.42295,
+        "longitude": 78.36335,
+        "bearing": 253.6,
+        "speed": 54,
+        "timestamp": "2026-06-05T10:04:30.000Z"
+      },
+      {
+        "latitude": 17.422805,
+        "longitude": 78.362835,
+        "bearing": 253.6,
+        "speed": 56,
+        "timestamp": "2026-06-05T10:04:33.000Z"
+      },
+      {
+        "latitude": 17.42266,
+        "longitude": 78.36232,
+        "bearing": 253.6,
+        "speed": 59,
+        "timestamp": "2026-06-05T10:04:36.000Z"
+      },
+      {
+        "latitude": 17.422515,
+        "longitude": 78.361805,
+        "bearing": 253.6,
+        "speed": 60,
+        "timestamp": "2026-06-05T10:04:39.000Z"
+      },
+      {
+        "latitude": 17.42237,
+        "longitude": 78.36129,
+        "bearing": 253.6,
+        "speed": 64,
+        "timestamp": "2026-06-05T10:04:42.000Z"
+      },
+      {
+        "latitude": 17.422225,
+        "longitude": 78.360775,
+        "bearing": 253.6,
+        "speed": 65,
+        "timestamp": "2026-06-05T10:04:45.000Z"
+      },
+      {
+        "latitude": 17.42208,
+        "longitude": 78.36026,
+        "bearing": 253.6,
+        "speed": 66,
+        "timestamp": "2026-06-05T10:04:48.000Z"
+      },
+      {
+        "latitude": 17.421935,
+        "longitude": 78.359745,
+        "bearing": 253.6,
+        "speed": 64,
+        "timestamp": "2026-06-05T10:04:51.000Z"
+      },
+      {
+        "latitude": 17.42179,
+        "longitude": 78.35923,
+        "bearing": 253.6,
+        "speed": 62,
+        "timestamp": "2026-06-05T10:04:54.000Z"
+      },
+      {
+        "latitude": 17.421645,
+        "longitude": 78.358715,
+        "bearing": 253.6,
+        "speed": 59,
+        "timestamp": "2026-06-05T10:04:57.000Z"
+      },
+      {
+        "latitude": 17.4215,
+        "longitude": 78.3582,
+        "bearing": 288.1,
+        "speed": 50,
+        "timestamp": "2026-06-05T10:05:00.000Z"
+      },
+      {
+        "latitude": 17.421645,
+        "longitude": 78.357735,
+        "bearing": 288.1,
+        "speed": 52,
+        "timestamp": "2026-06-05T10:05:03.000Z"
+      },
+      {
+        "latitude": 17.42179,
+        "longitude": 78.35727,
+        "bearing": 288.1,
+        "speed": 55,
+        "timestamp": "2026-06-05T10:05:06.000Z"
+      },
+      {
+        "latitude": 17.421935,
+        "longitude": 78.356805,
+        "bearing": 288.1,
+        "speed": 56,
+        "timestamp": "2026-06-05T10:05:09.000Z"
+      },
+      {
+        "latitude": 17.42208,
+        "longitude": 78.35634,
+        "bearing": 288.1,
+        "speed": 54,
+        "timestamp": "2026-06-05T10:05:12.000Z"
+      },
+      {
+        "latitude": 17.422225,
+        "longitude": 78.355875,
+        "bearing": 288.1,
+        "speed": 53,
+        "timestamp": "2026-06-05T10:05:15.000Z"
+      },
+      {
+        "latitude": 17.42237,
+        "longitude": 78.35541,
+        "bearing": 288.1,
+        "speed": 52,
+        "timestamp": "2026-06-05T10:05:18.000Z"
+      },
+      {
+        "latitude": 17.422515,
+        "longitude": 78.354945,
+        "bearing": 288.1,
+        "speed": 49,
+        "timestamp": "2026-06-05T10:05:21.000Z"
+      },
+      {
+        "latitude": 17.42266,
+        "longitude": 78.35448,
+        "bearing": 288.1,
+        "speed": 47,
+        "timestamp": "2026-06-05T10:05:24.000Z"
+      },
+      {
+        "latitude": 17.422805,
+        "longitude": 78.354015,
+        "bearing": 288.1,
+        "speed": 45,
+        "timestamp": "2026-06-05T10:05:27.000Z"
+      },
+      {
+        "latitude": 17.42295,
+        "longitude": 78.35355,
+        "bearing": 288.1,
+        "speed": 45,
+        "timestamp": "2026-06-05T10:05:30.000Z"
+      },
+      {
+        "latitude": 17.423095,
+        "longitude": 78.353085,
+        "bearing": 288.1,
+        "speed": 47,
+        "timestamp": "2026-06-05T10:05:33.000Z"
+      },
+      {
+        "latitude": 17.42324,
+        "longitude": 78.35262,
+        "bearing": 288.1,
+        "speed": 49,
+        "timestamp": "2026-06-05T10:05:36.000Z"
+      },
+      {
+        "latitude": 17.423385,
+        "longitude": 78.352155,
+        "bearing": 288.1,
+        "speed": 51,
+        "timestamp": "2026-06-05T10:05:39.000Z"
+      },
+      {
+        "latitude": 17.42353,
+        "longitude": 78.35169,
+        "bearing": 288.1,
+        "speed": 54,
+        "timestamp": "2026-06-05T10:05:42.000Z"
+      },
+      {
+        "latitude": 17.423675,
+        "longitude": 78.351225,
+        "bearing": 288.1,
+        "speed": 54,
+        "timestamp": "2026-06-05T10:05:45.000Z"
+      },
+      {
+        "latitude": 17.42382,
+        "longitude": 78.35076,
+        "bearing": 288.1,
+        "speed": 56,
+        "timestamp": "2026-06-05T10:05:48.000Z"
+      },
+      {
+        "latitude": 17.423965,
+        "longitude": 78.350295,
+        "bearing": 288.1,
+        "speed": 53,
+        "timestamp": "2026-06-05T10:05:51.000Z"
+      },
+      {
+        "latitude": 17.42411,
+        "longitude": 78.34983,
+        "bearing": 288.1,
+        "speed": 53,
+        "timestamp": "2026-06-05T10:05:54.000Z"
+      },
+      {
+        "latitude": 17.424255,
+        "longitude": 78.349365,
+        "bearing": 288.1,
+        "speed": 50,
+        "timestamp": "2026-06-05T10:05:57.000Z"
+      },
+      {
+        "latitude": 17.4244,
+        "longitude": 78.3489,
+        "bearing": 288.1,
+        "speed": 0,
+        "timestamp": "2026-06-05T10:06:00.000Z"
+      }
+    ]
+  }
+}
